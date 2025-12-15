@@ -1,0 +1,10 @@
+If there's a need to reinstall kernel
+some of these may be worth typing
+(these notes may become partially useless in the hour of need):
+-> boot arch live env using usb and:
+lsblk
+mount /dev/nvme0n1p6 /mnt
+mount /dev/nvme0n1p4 (~300MB) /mnt/boot
+arch-chroot /mnt
+mount -o remount,rw /
+pacman -Syu linux

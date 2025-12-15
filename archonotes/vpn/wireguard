@@ -1,0 +1,16 @@
+No DNS leaks out-of-the-box:
+-> install wireguard-tools
+(umask 077; wg genkey > peer_A.key)
+wg pubkey < peer_A.key > peer_A.pub
+-> download config file from VPN vendor
+(e.g. wireshark https://my.surfshark.com/vpn/manual-setup)
+-> input public key &/or download config and insert private key(?)
+cp pl-waw.conf /etc/wireguard/
+sudo wg-quick up pl-waw
+
+sudo wg show
+
+Lack of resolvconf:
+sudo pacman -Syu resolvconf (choose e.g. systemd-resolved)
+systemctl enable systemd-resolved.service
+systemctl start systemd-resolved.service

@@ -1,0 +1,6 @@
+sudo systemctl keyd start
+sudo vim /etc/keyd/default.conf
+sudo keyd reload
+
+https://github.com/rvaiya/keyd
+https://askubuntu.com/questions/1364352/remap-a-key-combination-to-another-combination-e-g-altgrc-ctrlc-under-wa

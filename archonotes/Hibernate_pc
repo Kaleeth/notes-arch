@@ -1,0 +1,23 @@
+consult steps in wiki:
+https://wiki.archlinux.org/title/Power_management/Suspend_and_hibernate#Hibernation
+
+Kernel parameters in GRUB_CMDLINE_LINUX_DEFAULT in /etc/default/grub.
+
+for regenerating initramfs:
+sudo mkinitcpio -p linux
+
+In case of error:
+bsdtar: Failed to set default locale
+# locale
+Any warnings? Eg:
+# export LC_ALL="en_US.UTF-8"
+(maybe also : sudo locale-gen "en_US.UTF-8")
+Take heed:
+https://wiki.archlinux.org/title/locale#LC_ALL:_troubleshooting 
+
+To reload grub settings (pull GRUB_CMDLINE_LINUX_DEFAULT):
+sudo grub-mkconfig -o /boot/grub/grub.cfg
+
+
+PS.
+To check swap partition status consult /etc/fstab.

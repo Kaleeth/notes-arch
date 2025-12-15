@@ -1,0 +1,14 @@
+ToBeAnalyzed
+
+sudo openvpn /etc/openvpn/<configurations/><*>.ovpn
+requires inputing user-name and passwd from https://my.surfshark.com/vpn/manual-setup/main/openvpn, each time(??)
+
+client.conf w /etc/openvpn/ czy ../client/ ?
+
+DNS leaks!
+https://support.surfshark.com/hc/en-us/articles/360021037760-How-to-configure-custom-DNS-on-a-Linux-device
+first method gives only partial results, de facto still leaking
+
+second approach of automation encroaches on NetworkManager
+how to force NetworkManager to update /etc/resolv.conf opening/closing Vpn connection?
+many different, weird methods, techniques, uncertain number of which is not up-to-date

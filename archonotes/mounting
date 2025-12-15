@@ -1,0 +1,7 @@
+lsblk
+lsusb
+sudo mkdir /mnt/<mountpoint>
+mount <volume-in-lsblk> /mnt/<mountpoint>
+
+gio mounting buggy, but gio mount -li has some info
+need better alternative for cli mounting of mtp storage

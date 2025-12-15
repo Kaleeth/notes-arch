@@ -1,0 +1,9 @@
+pulseudio - to check status
+
+if potentially settings are corrupted/just bad
+rm  ~/.config/pulse/*
+and reboot
+
+if using wireplumber
+then pacman -Syu it
+and also check pipewire-pulse

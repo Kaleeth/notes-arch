@@ -1,0 +1,8 @@
+ERROR: One or more PGP signatures could not be verified:
+gpg (--keyserver hkps://keys.openpgp.org/) --search-keys <key-to-check>
+gpg --recv-key <key>
+gpg --delete-key <ke>
+
+pacman_key --refresh-keys
+
+makepkg -is --skippgpcheck # if need really be & not sure if working e.g. in case of pacman-static

@@ -1,0 +1,2 @@
+git master main trunk branch name by default:
+git config --global init.defaultBranch <e.g. master>

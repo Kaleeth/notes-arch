@@ -1,0 +1,3 @@
+# show installed foreign packages (e.g. google-chrome)
+pacman -Qm
+# for details on installing/updating search for ~/src-packages-git/install_update.md

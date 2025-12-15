@@ -1,0 +1,13 @@
+pulseudio - to check statusu
+
+pulseudio - to check statusu\r
+pulseudio - to check statusu\r
+pulseudio - to check statusu/n
+pulseudio - to check statsu
+if potentially settings are corrupted/just bad
+rm  ~/.config/pulse/*
+and reboot
+
+if using wireplumber
+then pacman -Syu it
+and also check pipewire-pulse
